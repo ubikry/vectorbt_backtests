@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Data & Cache
+data/raw/
+data/cache/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (optional - keep figures for now, skip large CSV if needed)
+results/*.csv
+!results/top20_param_search_results.csv
+!results/top20_param_search_results_1825d.csv
